@@ -5,7 +5,7 @@
   <p>
     <a href="https://nasdroid.com"><strong>Website</strong></a> ·
     <a href="https://nasdroid.com/releases"><strong>Releases &amp; SHA-256 (v1.1.0)</strong></a> ·
-    <a href="https://nasdroid.com/security"><strong>5-Min Packet Audit</strong></a> ·
+    <a href="https://nasdroid.com/security"><strong>Security &amp; Privacy</strong></a> ·
     <a href="https://nasdroid.com/self-host"><strong>Self-Host Relay</strong></a> ·
     <a href="https://github.com/nasdroid-app/nasdroid/blob/main/README.zh-CN.md"><strong>简体中文</strong></a>
   </p>
@@ -30,7 +30,7 @@
 ### What Makes It Different
 
 - **The phone *is* the NAS server** (not a remote client for TrueNAS/Synology). We compiled 9 standard server protocols (SMB 2.1, WebDAV, S3, SFTP, FTPS, DLNA, OpenSubsonic, OPDS 1.2, and an OAuth 2.1 **Model Context Protocol (MCP)** Server) + local full-text search, offline CJK OCR, and offline speech-to-text into one unrooted Android APK (`Android 8.0+ arm64-v8a`).
-- **Auditable Privacy, Not Marketing Promises:** Zero accounts, zero ads, zero analytics SDKs, `android:allowBackup="false"`, and 13 auditable manifest permissions. Turn off the optional stateless update-check in **Settings → About** and verify literally **0 WAN packets** yourself in 5 minutes ([nasdroid.com/security](https://nasdroid.com/security)).
+- **Offline-First & Firewall-Friendly:** Zero accounts, zero ads, zero analytics SDKs, `android:allowBackup="false"`, and 13 minimal manifest permissions. Block its WAN access permanently in RethinkDNS / NetGuard or run on an air-gapped LAN—all local protocols, OCR, and offline speech keep working ([nasdroid.com/security](https://nasdroid.com/security)).
 - **Zero Lock-In Remote Access:** Use LAN, IPv6/WireGuard/Tailscale, direct browser **WebRTC P2P** (`nas-p2p`), or host our Apache-2.0 [`nas-relay-edge`](https://github.com/nasdroid-app/nas-relay-edge) binary (`<10 MB` RAM, zero database) on any $4 VPS in 3 minutes. Optional Pro only funds managed Official Cloud Relay bandwidth.
 
 ### Start Here (Most Read Playbooks)
