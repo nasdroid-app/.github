@@ -1,26 +1,41 @@
 <div align="center">
   <h1>NASDroid</h1>
-  <p><strong>Turn any Android phone into a local-first personal NAS &amp; home media hub.</strong></p>
+  <p><strong>Your drawer phone is already a 1.5W fanless micro-server with a built-in UPS.</strong></p>
+  <p>把闲置旧安卓手机免 Root 变成 1.5W 静音私有 NAS（自带电池 UPS · 9 大标准协议 · 本地 AI MCP · WebRTC P2P）</p>
   <p>
-    <a href="https://nasdroid.com">Website</a> ·
-    <a href="https://nasdroid.com/security">Security &amp; Self-Audit</a> ·
-    <a href="https://nasdroid.com/self-host">Self-Host Relay</a> ·
-    <a href="https://nasdroid.com/community">Community</a>
+    <a href="https://nasdroid.com"><strong>Website</strong></a> ·
+    <a href="https://nasdroid.com/releases"><strong>Releases &amp; SHA-256 (v1.1.0)</strong></a> ·
+    <a href="https://nasdroid.com/security"><strong>5-Min Packet Audit</strong></a> ·
+    <a href="https://nasdroid.com/self-host"><strong>Self-Host Relay</strong></a> ·
+    <a href="https://github.com/nasdroid-app/nasdroid/blob/main/README.zh-CN.md"><strong>简体中文</strong></a>
   </p>
 </div>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://nasdroid.com/assets/screenshots/web-files-dark.webp" />
+    <img alt="NASDroid Web Console running from an unrooted Android phone NAS" src="https://nasdroid.com/assets/screenshots/web-files-light.webp" width="840" />
+  </picture>
+</p>
 
 ---
 
 ### Repositories
 
-| Repository | Description | License |
+| Repository | What's Inside | License / Model |
 |---|---|---|
-| [**`nasdroid-app/nasdroid`**](https://github.com/nasdroid-app/nasdroid) | Public releases, issue tracker, roadmap & community discussions for the NASDroid Android app | Public Hub |
-| [**`nasdroid-app/nas-relay-edge`**](https://github.com/nasdroid-app/nas-relay-edge) | Open-source standalone TLS 1.3 reverse-tunnel & STUN relay server (`nas-relay-edge`, `nas-mesh`, `nas-proto`), Docker/systemd/reverse-proxy templates, Android keep-alive matrix & client playbooks | Apache-2.0 |
+| [**`nasdroid-app/nasdroid`**](https://github.com/nasdroid-app/nasdroid) | Main hub: `v1.1.0` releases & SHA-256 checksums, 7 practical playbooks (spicy-pillow battery safety, Claude/Cursor MCP, Obsidian WebDAV, Windows `:4450` SMB bridge, OpenSubsonic/OPDS, Restic/camera FTP), issue tracker & discussions | Docs: **CC-BY-4.0** · APK: **Proprietary (Free Local Core, 0 Ads)** |
+| [**`nasdroid-app/nas-relay-edge`**](https://github.com/nasdroid-app/nas-relay-edge) | Standalone single-binary Rust TLS 1.3 reverse-tunnel & UDP STUN relay (`nas-relay-edge`), wire protocol (`nas-proto`), mesh transport (`nas-mesh`), pure-Rust WebRTC DataChannel proxy (`nas-p2p`), Docker/systemd/Caddy/Nginx templates & Android 24/7 keep-alive matrix | **Apache-2.0 (Open Source)** |
 
-### Core Principles
+### What Makes It Different
 
-- **Local-First & Zero Accounts:** Your files stay on your phone's storage. No mandatory sign-ups, no ads, no third-party analytics SDKs.
-- **9 Standard Protocols:** SMB 2.1, WebDAV, S3, SFTP, FTP/FTPS, DLNA, OpenSubsonic, OPDS 1.2, and MCP (OAuth 2.1), plus an installable Web Console PWA.
-- **Zero Lock-In Remote Access:** Connect via LAN, IPv6/WireGuard/Tailscale, direct WebRTC P2P, or host your own unlimited [`nas-relay-edge`](https://github.com/nasdroid-app/nas-relay-edge) binary on any VPS in minutes.
-- **Verifiable Security:** Audit our exact network behavior and permissions in 5 minutes at **[nasdroid.com/security](https://nasdroid.com/security)**.
+- **The phone *is* the NAS server** (not a remote client for TrueNAS/Synology). We compiled 9 standard server protocols (SMB 2.1, WebDAV, S3, SFTP, FTPS, DLNA, OpenSubsonic, OPDS 1.2, and an OAuth 2.1 **Model Context Protocol (MCP)** Server) + local full-text search, offline CJK OCR, and offline speech-to-text into one unrooted Android APK (`Android 8.0+ arm64-v8a`).
+- **Auditable Privacy, Not Marketing Promises:** Zero accounts, zero ads, zero analytics SDKs, `android:allowBackup="false"`, and 13 auditable manifest permissions. Turn off the optional stateless update-check in **Settings → About** and verify literally **0 WAN packets** yourself in 5 minutes ([nasdroid.com/security](https://nasdroid.com/security)).
+- **Zero Lock-In Remote Access:** Use LAN, IPv6/WireGuard/Tailscale, direct browser **WebRTC P2P** (`nas-p2p`), or host our Apache-2.0 [`nas-relay-edge`](https://github.com/nasdroid-app/nas-relay-edge) binary (`<10 MB` RAM, zero database) on any $4 VPS in 3 minutes. Optional Pro only funds managed Official Cloud Relay bandwidth.
+
+### Start Here (Most Read Playbooks)
+
+- [How Not to Build a "Spicy Pillow": 24/7 Battery Safety, USB-C PD Hubs & External SSDs](https://github.com/nasdroid-app/nasdroid/blob/main/docs/guides/spare-phone-nas-hardware-battery.md)
+- [Connect Claude Desktop, Cursor & Windsurf to Local Phone Files via MCP](https://github.com/nasdroid-app/nasdroid/blob/main/docs/guides/mcp-claude-cursor-local-files.md)
+- [Android SMB Without Root on Windows 10/11 (`:4450` Bridge), macOS Finder, Infuse & Travel NAS](https://github.com/nasdroid-app/nasdroid/blob/main/docs/guides/home-cinema-smb-webdav-dlna-pwa.md)
+- [闲置旧安卓手机免 Root 改造 24/7 私有 NAS 实战指南（简体中文）](https://github.com/nasdroid-app/nasdroid/blob/main/docs/guides/old-phone-nas-zh.md)
