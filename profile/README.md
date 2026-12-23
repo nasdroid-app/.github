@@ -1,7 +1,7 @@
 <div align="center">
   <h1>NASDroid</h1>
-  <p><strong>Your drawer phone is already a 1.5W fanless micro-server with a built-in UPS.</strong></p>
-  <p>把闲置旧安卓手机免 Root 变成 1.5W 静音私有 NAS（自带电池 UPS · 9 大标准协议 · 本地 AI MCP · WebRTC P2P）</p>
+  <p><strong>Turn any old or spare Android phone into a silent, fanless private NAS server — with a built-in UPS.</strong></p>
+  <p>把闲置旧安卓手机免 Root 变成零账号静音私有 NAS（自带电池 UPS · 9 大标准协议 · 本地 AI MCP · WebRTC P2P）</p>
   <p>
     <a href="https://nasdroid.com"><strong>Website</strong></a> ·
     <a href="https://nasdroid.com/releases"><strong>Releases &amp; SHA-256 (v1.1.0)</strong></a> ·
